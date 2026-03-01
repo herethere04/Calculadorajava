@@ -18,6 +18,6 @@ O projeto utiliza a delegação de responsabilidades, onde o `Main.java` atua co
 | `Divisao.java` | Realiza divisões com proteção contra denominador zero. |
 
 ## 🛠️ Como rodar
-1. Clone o repositório: `git clone https://github.com/SEU_USUARIO/calculadora-java.git`
+1. Clone o repositório: `git clone https://github.com/herethere04/calculadora-java.git`
 2. Compile os arquivos: `javac src/*.java`
 3. Execute: `java src/Main`
